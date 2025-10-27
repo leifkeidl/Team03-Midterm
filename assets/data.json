@@ -1,0 +1,50 @@
+{
+  "dishes": [
+    {
+      "dishName": "Carnivore Pizza (12\")",
+      "restaurant": "Steve's Pizza Palace",
+      "description": "",
+      "price": 22.99,
+      "image": "assets/dishes/pizzaSteve's.jpg"
+    },
+    
+    {
+      "dishName": "Quesabirria",
+      "restaurant": "Las Palmas",
+      "description": "Three quesadillas wrapped around birria meat, onions and cilantro. Served with dipping broth and limes.",
+      "price": 13.99,
+      "image": "assets/dishes/quesabirriaLP.jpg"
+    },
+    {
+      "dishName": "Street Corn 'Elates'",
+      "restaurant": "Las Palmas",
+      "description": "Mexican street corn, mayo, cotija cheese, lime juice & tajin seasoning.",
+      "price": 5.99,
+      "image": "assets/dishes/cornLP.jpg"
+    },
+
+    
+    {
+      "dishName": "French Toast, Eggs & Bacon",
+      "restaurant": "Country Kitchen",
+      "description": "Two farm-fresh eggs any style, two strips of cherrywood-smoked bacon and two thick slices of French toast sprinkled with powdered sugar. Served with butter and syrup.",
+      "price": 10.99,
+      "image": "assets/dishes/frenchtoastCK.jpg"
+    },
+    {
+      "dishName": "The Country's Best Skillet",
+      "restaurant": "Country Kitchen",
+      "description": "Scrambled eggs, diced ham, crumbled bacon, two sausage links, and two strips of cherrywood-smoked bacon over a bed of shredded, seasoned hash brown potatoes. Served with your choice of toast, pancakes, French toast, fruit of the day, or biscuit.",
+      "price": 13.99,
+      "image": "assets/dishes/skilletCK.jpg"
+    },
+    {
+      "dishName": "Western Omelette",
+      "restaurant": "Country Kitchen",
+      "description": "Tender ham, onion, green peppers and our four-cheese blend. Served with seasoned hash browns and your choice of toast, pancakes, French toast, fruit of the day, or biscuit.",
+      "price": 13.49,
+      "image": "assets/dishes/westernomletteCK.jpg"
+    }
+    
+  ]
+}

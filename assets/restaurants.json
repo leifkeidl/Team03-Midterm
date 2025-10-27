@@ -1,0 +1,58 @@
+{
+  "restaurants": [
+    {
+      "name": "Steve's Pizza Palace",
+      "image": "assets/stevesLogo.jpeg",
+      "cuisine": "Italian",
+      "price": "$$",
+      "description": "One of the best known restaurants in the area, Steve's Pizza Palace has been around for over 50 years. They offer dine-in, carryout, and delivery within the city of Platteville.",
+      "lat": 42.7346,
+      "lng": -90.4743
+    },
+    {
+      "name": "Las Palmas",
+      "image": "assets/laspalmasLogo.jpg",
+      "cuisine": "Mexican",
+      "price": "$",
+      "description": "Las Palmas is a Mexican restaurant serving a long menu of Mexican dishes, including burritos and enchiladas, and also serves margaritas.",
+      "lat": 42.7340,
+      "lng": -90.4800
+    },
+    {
+      "name": "Badger Bros Coffee",
+      "image": "assets/badgerbrosLogo.jpg",
+      "cuisine": "Cafe",
+      "price": "$$",
+      "description": "A local favorite coffee shop offering handcrafted espresso drinks, bakery items, and a cozy atmosphere perfect for studying or relaxing with friends.",
+      "lat": 42.7365,
+      "lng": -90.4790
+    },
+    {
+      "name": "Country Kitchen",
+      "image": "assets/countrykitchenLogo.jpg",
+      "cuisine": "American",
+      "price": "$",
+      "description": "A home-style diner offering hearty breakfast plates, comfort food classics, and a welcoming environment popular with locals and visitors alike.",
+      "lat": 42.7372,
+      "lng": -90.4765
+    },
+    {
+      "name": "Driftless Market",
+      "image": "assets/driftlessmarketLogo.png",
+      "cuisine": "Cafe",
+      "price": "$$$",
+      "description": "A farm-to-table café and grocery store that sells local produce, artisan sandwiches, soups, and fresh baked goods. They emphasize sustainability and community.",
+      "lat": 42.7358,
+      "lng": -90.4785
+    },
+    {
+      "name": "Fiesta Cancun",
+      "image": "assets/fiestacancunLogo.jpg",
+      "cuisine": "Mexican",
+      "price": "$$",
+      "description": "A vibrant Mexican restaurant known for fajitas, tacos, and a lively atmosphere. They pride themselves on their margaritas and traditional dishes.",
+      "lat": 42.7335,
+      "lng": -90.4770
+    }
+  ]
+}
